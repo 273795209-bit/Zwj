@@ -12,3 +12,4 @@
 
 ## Result Check
 ✅ Check: The repository page opens, and you can see the README.md file displayed on the main page.
+- [Frequently Asked Questions](./faq.md)
