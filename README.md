@@ -1,15 +1,16 @@
-# Guide: Create a private repository with a README
-## Prerequisites
-1. You have logged into your GitHub account on a desktop browser (English interface).
-2. Stable internet connection.
+# Notion User Documentation
+This repository is a technical writing course assignment, providing a complete documentation set for Notion.
 
-## Steps
-1. Click the plus `+` icon at the top-right of any GitHub page, then choose **New repository**.
-2. Enter a repository name (no spaces). Select the **Private** visibility option.
-3. Tick the checkbox: **Add a README file**.
-4. Click the green **Create repository** button.
-5. Wait for the repository page to load.
+## Project Description
+These documents are designed for beginner Notion users. They explain basic operations, solve common questions, and help users get familiar with Notion quickly. The whole project uses the GitHub collaborative workflow: create feature branches, open pull requests, receive peer reviews, and merge approved edits into the main branch.
 
-## Result Check
-✅ Check: The repository page opens, and you can see the README.md file displayed on the main page.
-- [Frequently Asked Questions](./faq.md)
+## Documents
+- `README.md` — Project overview and navigation
+- `quick start.md` — Quick start guide for new users
+- `user guide.md` — Step-by-step instructions for 1–2 practical Notion tasks
+- `faq.md` — Frequently asked questions
+- `agents.md` — Definition of roles and AI editing rules
+- `final project.md` — Final revised submission after peer review
+
+## Target Audience
+People who have not used Notion before and want to learn its basic functions.
